@@ -1,0 +1,13 @@
+SELECT *
+FROM train
+WHERE uniprot_id IN (
+    'P02768',
+    'P02766',
+    'P02671',
+    'F8W696',
+    'P02652',
+    'P61626',
+    'P06396',
+    'F5H6I0',
+    'P01034'
+);

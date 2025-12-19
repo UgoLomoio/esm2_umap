@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+umap-learn
+matplotlib
+requests
+pyarrow
+fastparquet
+plotly
+kaleido==0.1.*
+shap

@@ -1,0 +1,450 @@
+	Clinical Significance
+>1?	Likely pathogenic
+s2C	Variant of uncertain significance
+s2F	Variant of uncertain significance
+s2P	Unknown
+s2Y	Variant of uncertain significance
+p3C	Variant of uncertain significance
+p3G	Variant of uncertain significance
+p3H	Variant of uncertain significance
+p3L	Variant of uncertain significance
+p3S	Variant of uncertain significance
+|4*	Unknown
+|4F	Unknown
+|4P	Unknown
+|4T	Unknown
+P5A	Unknown
+P5E	Unknown
+P5L	Unknown
+P5M	Unknown
+66G	Unknown
+66P	Unknown
+66S	Unknown
+66T	Unknown
+66V	Unknown
+17*	Pathogenic
+17F	Unknown
+17S	Pathogenic
+78D	Unknown
+78N	Unknown
+78P	Unknown
+78S	Unknown
+78T	Unknown
+78V	Unknown
+69E	Unknown
+69G	Unknown
+69L	Unknown
+69M	Unknown
+910F	Unknown
+910P	Unknown
+910R	Unknown
+910V	Unknown
+|11E	Unknown
+|11P	Pathogenic
+|11S	Variant of uncertain significance
+|11V	Unknown
+B12P	Unknown
+B12Q	Unknown
+B12R	Unknown
+B12V	Unknown
+213H	Unknown
+213F	Unknown
+213P	Unknown
+213R	Unknown
+M14C	Unknown
+M14F	Unknown
+M14P	Unknown
+G15F	Unknown
+G15P	Unknown
+G15V	Unknown
+_16A	Unknown
+_16C	Unknown
+_16F	Unknown
+H17A	Variant of uncertain significance
+H17C	Unknown
+H17D	Variant of uncertain significance
+H17V	Variant of uncertain significance
+U18M	Unknown
+U18R	Unknown
+M19*	Unknown
+M19G	Unknown
+M19Q	Unknown
+M19V	Unknown
+A20G	Unknown
+A20P	Unknown
+A20T	Unknown
+N21F	Variant of uncertain significance
+N21L	Variant of uncertain significance
+N21V	Variant of uncertain significance
+ 22*	Unknown
+ 22L	Unknown
+ 22R	Unknown
+B23C	Unknown
+B23G	Unknown
+B23S	Unknown
+e24A	Unknown
+e24I	Unknown
+a26E	Unknown
+a26N	Unknown
+-27M	Unknown
+-27N	Unknown
+-27T	Unknown
+228*	Unknown
+228L	Unknown
+228R	Unknown
+-29F	Variant of uncertain significance
+-29G	Unknown
+m30*	Unknown
+m30H	Unknown
+m30N	Unknown
+i31*	Unknown
+i31L	Unknown
+c32C	Variant of uncertain significance
+c32G	Variant of uncertain significance
+c32H	Unknown
+c32P	Unknown
+r33D	Unknown
+r33Q	Unknown
+r33R	Unknown
+r33Y	Unknown
+o34A	Unknown
+o34F	Unknown
+o34L	Unknown
+o34S	Unknown
+g35E	Unknown
+g35G	Unknown
+g35P	Unknown
+g35S	Unknown
+g35T	Unknown
+g35V	Unknown
+l36*	Unknown
+l36D	Unknown
+l36K	Variant of uncertain significance
+l36Q	Variant of uncertain significance
+o37S	Unknown
+o37Y	Unknown
+b38A	Unknown
+b38E	Unknown
+b38R	Unknown
+b38V	Unknown
+u39M	Unknown
+u39N	Unknown
+u39R	Unknown
+l40*	Unknown
+l40A	Unknown
+l40L	Unknown
+l40T	Unknown
+i41F	Unknown
+i41H	Unknown
+i41I	Unknown
+i41K	Unknown
+i41Y	Unknown
+n42L	Unknown
+ 43M	Unknown
+ 43P	Unknown
+ 43R	Unknown
+ 43V	Unknown
+O44I	Unknown
+O44K	Unknown
+O44S	Unknown
+O44Y	Unknown
+S45*	Variant of uncertain significance
+S45F	Unknown
+S45G	Unknown
+S45R	Unknown
+S45S	Unknown
+S45W	Variant of uncertain significance
+S45Y	Unknown
+=46*	Unknown
+=46C	Unknown
+=46F	Unknown
+=46S	Unknown
+H47E	Unknown
+H47G	Unknown
+H47M	Unknown
+o48A	Unknown
+o48C	Unknown
+o48F	Unknown
+o48P	Unknown
+o48T	Unknown
+o48Y	Unknown
+m49A	Unknown
+m49E	Unknown
+m49R	Unknown
+m49V	Unknown
+m49W	Unknown
+o50C	Unknown
+o50I	Unknown
+o50L	Unknown
+o50V	Unknown
+o50Y	Unknown
+ 51D	Unknown
+ 51I	Unknown
+ 51L	Unknown
+ 51P	Unknown
+ 51Y	Unknown
+s52A	Unknown
+s52L	Unknown
+s52Q	Unknown
+s52S	Unknown
+a53C	Unknown
+a53F	Unknown
+a53P	Unknown
+a53T	Unknown
+a53Y	Unknown
+p54E	Unknown
+p54G	Unknown
+p54H	Variant of uncertain significance
+p54N	Variant of uncertain significance
+p54V	Unknown
+p54Y	Variant of uncertain significance
+i55F	Unknown
+i55N	Unknown
+i55T	Unknown
+e56*	Unknown
+e56D	Likely benign
+e56K	Unknown
+e56Q	Unknown
+e56V	Unknown
+n57A	Unknown
+n57D	Unknown
+n57I	Unknown
+n57L	Unknown
+s58E	Unknown
+s58H	Unknown
+s58N	Unknown
+s58V	Unknown
+s58Y	Unknown
+ 59*	Unknown
+ 59F	Unknown
+ 59I	Unknown
+O60P	Unknown
+O60Q	Unknown
+O60V	Unknown
+X61*	Unknown
+X61M	Unknown
+X61N	Unknown
+X61R	Unknown
+=62S	Unknown
+=62T	Unknown
+=62Y	Unknown
+963*	Unknown
+963E	Unknown
+963V	Unknown
+664*	Unknown
+664D	Unknown
+664K	Unknown
+664Q	Unknown
+664V	Unknown
+065*	Unknown
+065I	Unknown
+065K	Unknown
+065S	Unknown
+065T	Unknown
+666F	Unknown
+666K	Unknown
+666N	Unknown
+666S	Unknown
+666T	Unknown
+666V	Unknown
+ 67*	Unknown
+ 67A	Unknown
+ 67K	Unknown
+ 67Q	Unknown
+ 67V	Unknown
+G68E	Unknown
+G68I	Unknown
+G68N	Unknown
+G68R	Unknown
+N69F	Unknown
+N69L	Unknown
+N69M	Unknown
+=70*	Unknown
+=70D	Unknown
+=70K	Unknown
+=70Q	Unknown
+=70V	Unknown
+B71D	Unknown
+B71L	Unknown
+B71N	Unknown
+B71P	Unknown
+B71Q	Unknown
+B71Y	Unknown
+272*	Unknown
+272L	Unknown
+272P	Unknown
+272T	Unknown
+M73A	Unknown
+M73E	Unknown
+M73G	Unknown
+M73H	Unknown
+M73N	Unknown
+M73V	Unknown
+M73Y	Unknown
+ 74*	Unknown
+ 74C	Unknown
+ 74F	Unknown
+ 74M	Unknown
+ 74S	Unknown
+P75A	Unknown
+P75C	Unknown
+P75F	Unknown
+P75P	Unknown
+P75T	Unknown
+E76C	Unknown
+E76L	Unknown
+E76V	Unknown
+E76Y	Unknown
+=77C	Unknown
+=77I	Unknown
+=77N	Unknown
+=77R	Unknown
+=77T	Unknown
+178N	Unknown
+178R	Unknown
+ 79N	Unknown
+ 79A	Unknown
+ 79E	Unknown
+ 79H	Unknown
+ 79V	Unknown
+ 79Y	Unknown
+S80N	Unknown
+S80*	Unknown
+S80C	Unknown
+S80G	Unknown
+S80R	Unknown
+S80S	Unknown
+V81N	Unknown
+V81C	Unknown
+V81F	Unknown
+V81P	Unknown
+V81Y	Unknown
+=82N	Unknown
+=82I	Unknown
+=82L	Unknown
+=82V	Unknown
+183N	Unknown
+183*	Unknown
+183C	Unknown
+183F	Unknown
+183H	Unknown
+183S	Unknown
+M84F	Unknown
+M84H	Unknown
+M84I	Unknown
+M84R	Unknown
+M84V	Unknown
+S85F	Unknown
+S85M	Unknown
+S85V	Unknown
+R86*	Unknown
+R86C	Unknown
+R86D	Unknown
+R86F	Unknown
+R86H	Unknown
+R86N	Unknown
+R86S	Unknown
+S87*	Unknown
+S87C	Unknown
+S87F	Unknown
+S87H	Unknown
+S87N	Unknown
+S87S	Unknown
+V88A	Unknown
+V88I	Unknown
+V88N	Unknown
+V88S	Unknown
+A89*	Unknown
+A89D	Unknown
+A89G	Unknown
+A89K	Unknown
+A89Q	Unknown
+L90I	Unknown
+L90L	Unknown
+L90Y	Unknown
+A91A	Unknown
+A91I	Unknown
+A91N	Unknown
+A91S	Unknown
+V92H	Unknown
+V92L	Unknown
+V92R	Unknown
+V92T	Unknown
+L93I	Variant of uncertain significance
+L93N	Likely benign
+L93S	Variant of uncertain significance
+A94*	Unknown
+A94D	Unknown
+A94G	Unknown
+A94K	Unknown
+A94Q	Unknown
+L95*	Unknown
+L95N	Unknown
+L96A	Unknown
+L96G	Unknown
+L96M	Unknown
+L96N	Pathogenic
+L96R	Unknown
+S97*	Unknown
+S97D	Unknown
+S97K	Unknown
+L98*	Unknown
+L98C	Unknown
+L98D	Unknown
+L98N	Unknown
+L98S	Unknown
+S99D	Unknown
+S99G	Unknown
+S99T	Unknown
+S99V	Unknown
+G100*	Likely benign
+G100G	Unknown
+G100S	Unknown
+G100W	Likely benign
+G100Y	Unknown
+L101C	Variant of uncertain significance
+L101H	Unknown
+L101L	Unknown
+L101P	Unknown
+L101S	Variant of uncertain significance
+E102L	Unknown
+E102M	Unknown
+A103H	Unknown
+A103I	Unknown
+A103K	Unknown
+I104R	Unknown
+I104Y	Unknown
+Q105M	Variant of uncertain significance
+T107V	Unknown
+P108*	Unknown
+P108P	Unknown
+P108T	Unknown
+K109*	Unknown
+I110H	Unknown
+I110L	Unknown
+I110R	Unknown
+I110S	Unknown
+I110T	Unknown
+Q111*	Unknown
+Q111M	Unknown
+Q111N	Unknown
+Q111R	Unknown
+V112T	Unknown
+V112V	Unknown
+Y113G	Unknown
+Y113I	Unknown
+Y113S	Unknown
+S114*	Unknown
+S114Q	Variant of uncertain significance
+R115*	Unknown
+R115C	Unknown
+R115G	Unknown
+R115R	Unknown
+H116N	Unknown
+P117*	Unknown
+P117G	Unknown
+P117Q	Unknown
+E119I	Unknown
+E119L	Variant of uncertain significance
+E119V	Variant of uncertain significance
+N120Q	Unknown

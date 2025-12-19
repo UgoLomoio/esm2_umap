@@ -1,0 +1,137 @@
+,<b>UMAP-1</b>,<b>UMAP-2</b>,Consequence,Variant
+0,9.024746,2.8340878,<b>Likely benign</b>,R5H
+1,9.294439,2.9632156,<b>Benign</b>,L14V
+2,8.662566,2.5368192,<b>Benign</b>,G26C
+3,8.703859,2.5669217,<b>Benign</b>,G26S
+4,8.905025,3.9227877,<b>Pathogenic</b>,C30R
+5,8.924889,3.8916905,<b>Likely pathogenic</b>,C30Y
+6,9.170045,2.7739544,<b>Pathogenic</b>,L32P
+7,8.727059,3.8966355,<b>Pathogenic</b>,L32V
+8,9.020997,3.6335993,<b>Pathogenic</b>,D38E
+9,8.961056,3.7023885,<b>Pathogenic</b>,D38G
+10,8.321951,3.2055287,<b>Pathogenic</b>,D38N
+11,8.809287,3.7974842,<b>Pathogenic</b>,A39D
+12,8.197584,2.6947684,<b>Pathogenic</b>,A39V
+13,8.745442,3.7203703,<b>Likely pathogenic</b>,V40A
+14,8.694583,2.649729,<b>Pathogenic</b>,V40I
+15,8.83965,2.6421392,<b>Pathogenic</b>,V40L
+16,9.017668,3.092419,<b>Pathogenic</b>,S43N
+17,9.477339,2.9737878,<b>Likely pathogenic</b>,P44L
+18,9.416309,2.862944,<b>Pathogenic</b>,P44S
+19,8.853481,3.6718068,<b>Pathogenic</b>,A45T
+20,9.336321,3.1187434,<b>Likely benign</b>,N47K
+21,8.680754,3.0793445,<b>Pathogenic</b>,V48M
+22,9.825513,2.3151639,<b>Pathogenic</b>,V50A
+23,9.8047,2.3183744,<b>Pathogenic</b>,V50G
+24,9.454515,2.2526999,<b>Pathogenic</b>,V50L
+25,9.508575,2.290653,<b>Pathogenic</b>,V50M
+26,9.725985,2.2855947,<b>Pathogenic</b>,V52A
+27,9.643062,2.0020285,<b>Pathogenic</b>,F53I
+28,9.557086,2.1852605,<b>Pathogenic</b>,F53L
+29,9.642903,2.043521,<b>Pathogenic</b>,F53V
+30,8.931709,2.982279,<b>Pathogenic</b>,R54G
+31,8.861851,3.137051,<b>Pathogenic</b>,R54K
+32,8.861188,3.0665581,<b>Pathogenic</b>,R54T
+33,9.086601,2.7895505,<b>Pathogenic</b>,K55N
+34,8.890749,2.8061545,<b>Pathogenic</b>,A56D
+35,8.718417,3.1696694,<b>Pathogenic</b>,A56P
+36,8.713855,2.5578249,<b>Pathogenic</b>,A56T
+37,8.7041,2.7826355,<b>Pathogenic</b>,D58A
+38,8.646087,2.8145812,<b>Pathogenic</b>,D58H
+39,8.633907,2.809877,<b>Pathogenic</b>,D58V
+40,9.235986,2.9792304,<b>Pathogenic</b>,T60I
+41,9.269006,3.0068083,<b>Pathogenic</b>,T60N
+42,9.687036,1.9610648,<b>Pathogenic</b>,W61L
+43,9.036679,2.7471313,<b>Pathogenic</b>,E62D
+44,8.818741,2.7648902,<b>Pathogenic</b>,E62G
+45,9.134742,2.794458,<b>Likely pathogenic</b>,F64L
+46,9.594224,2.1772304,<b>Pathogenic</b>,F64S
+47,8.742043,3.077622,<b>Pathogenic</b>,A65D
+48,8.73605,2.5021856,<b>Pathogenic</b>,A65S
+49,8.61002,2.5697362,<b>Pathogenic</b>,A65T
+50,8.286107,2.7064977,<b>Pathogenic</b>,A65V
+51,8.8141575,3.6388936,<b>Pathogenic</b>,G67A
+52,8.809381,3.319841,<b>Pathogenic</b>,G67E
+53,8.736385,3.7410047,<b>Pathogenic</b>,G67R
+54,8.832541,3.5824826,<b>Pathogenic</b>,G67V
+55,9.36643,2.2812042,<b>Pathogenic</b>,T69A
+56,9.343842,2.2947528,<b>Pathogenic</b>,T69I
+57,9.283841,2.391763,<b>Pathogenic</b>,T69S
+58,9.155866,3.0415256,<b>Likely pathogenic</b>,S70G
+59,9.908901,2.1033099,<b>Pathogenic</b>,S70I
+60,9.156259,3.0234685,<b>Pathogenic</b>,S70N
+61,9.806311,2.2890513,<b>Pathogenic</b>,S70R
+62,9.879985,2.2083573,<b>Pathogenic</b>,S72P
+63,9.893982,2.1000075,<b>Pathogenic</b>,G73E
+64,9.784037,2.1245196,<b>Pathogenic</b>,G73R
+65,8.326227,4.7230434,<b>Pathogenic</b>,E74A
+66,8.308027,4.769962,<b>Pathogenic</b>,E74G
+67,8.236362,4.814469,<b>Pathogenic</b>,E74K
+68,8.339218,4.779874,<b>Pathogenic</b>,E74Q
+69,8.313277,4.756651,<b>Likely pathogenic</b>,E74S
+70,8.677883,3.2270699,<b>Pathogenic</b>,L75M
+71,8.612408,3.2593813,<b>Pathogenic</b>,L75P
+72,8.5902605,3.2343636,<b>Pathogenic</b>,L75Q
+73,8.587771,3.26015,<b>Pathogenic</b>,L75R
+74,8.38971,4.5982985,<b>Pathogenic</b>,G77R
+75,8.951131,3.5902135,<b>Pathogenic</b>,L78H
+76,8.90989,3.5762744,<b>Pathogenic</b>,L78R
+77,8.69417,3.7070758,<b>Likely pathogenic</b>,T79A
+78,8.721099,3.5553913,<b>Pathogenic</b>,T79K
+79,9.401126,3.125198,<b>Pathogenic</b>,T80A
+80,8.560745,2.670925,<b>Pathogenic</b>,T80I
+81,9.328137,3.0680056,<b>Pathogenic</b>,T80S
+82,8.703091,3.633724,<b>Pathogenic</b>,E81G
+83,8.499061,3.3477216,<b>Pathogenic</b>,E81K
+84,8.49676,3.3417995,<b>Pathogenic</b>,E82K
+85,8.773652,3.9194386,<b>Pathogenic</b>,F84L
+86,9.3252535,2.442209,<b>Pathogenic</b>,F84S
+87,9.145897,2.7787,<b>Likely pathogenic</b>,E86D
+88,9.513805,2.9649787,<b>Likely pathogenic</b>,G87R
+89,9.398012,3.0940847,<b>Pathogenic</b>,I88L
+90,9.436996,2.5279667,<b>Pathogenic</b>,Y89H
+91,9.327962,2.6832383,<b>Pathogenic</b>,K90N
+92,8.486093,3.9119842,<b>Likely pathogenic</b>,K90Q
+93,9.668517,2.2957044,<b>Pathogenic</b>,V91A
+94,9.353983,3.0411866,<b>Pathogenic</b>,I93V
+95,8.196601,4.717564,<b>Likely pathogenic</b>,D94H
+96,9.938829,2.268786,<b>Pathogenic</b>,S97Y
+97,8.388432,3.7632334,<b>Pathogenic</b>,Y98F
+98,8.762004,2.5907898,<b>Pathogenic</b>,A101S
+99,8.676209,2.5500655,<b>Pathogenic</b>,A101T
+100,8.2599745,2.7356894,<b>Pathogenic</b>,A101V
+101,9.441069,3.1413517,<b>Likely pathogenic</b>,I104L
+102,9.69807,3.830146,<b>Pathogenic</b>,I104N
+103,9.736521,3.8825533,<b>Pathogenic</b>,I104S
+104,9.694118,3.8240633,<b>Pathogenic</b>,I104T
+105,9.47395,3.1828072,<b>Likely pathogenic</b>,I104V
+106,8.495184,4.1290884,<b>Pathogenic</b>,H108R
+107,8.541638,3.971954,<b>Pathogenic</b>,E109D
+108,8.200751,4.7874846,<b>Pathogenic</b>,E109K
+109,8.206234,4.7616544,<b>Pathogenic</b>,E109Q
+110,8.309031,4.4133773,<b>Likely pathogenic</b>,E109V
+111,8.716161,3.939441,<b>Likely pathogenic</b>,H110D
+112,8.675772,3.9416637,<b>Likely pathogenic</b>,H110N
+113,8.414884,3.908577,<b>Pathogenic</b>,A111S
+114,8.462058,4.067881,<b>Pathogenic</b>,A117G
+115,8.401554,3.7452154,<b>Pathogenic</b>,A117S
+116,8.414435,3.1592731,<b>Likely benign</b>,D119N
+117,9.464632,2.6497102,<b>Likely benign</b>,P122R
+118,9.16369,3.0037496,<b>Benign</b>,R124H
+119,8.624139,2.5935295,<b>Likely pathogenic</b>,T126I
+120,9.133674,3.1384327,<b>Pathogenic</b>,T126N
+121,8.972354,3.852041,<b>Pathogenic</b>,I127M
+122,9.4103565,3.0744946,<b>Pathogenic</b>,I127V
+123,8.540735,2.4362698,<b>Pathogenic</b>,A129S
+124,8.595242,2.4493454,<b>Pathogenic</b>,A129T
+125,8.989367,3.742778,<b>Pathogenic</b>,L131M
+126,8.989065,2.7600982,<b>Pathogenic</b>,Y134C
+127,9.002423,2.837774,<b>Pathogenic</b>,Y134H
+128,8.484387,3.794552,<b>Pathogenic</b>,Y136S
+129,8.76006,2.5263762,<b>Benign</b>,T139M
+130,8.392389,3.7811446,<b>Pathogenic</b>,A140S
+131,8.562772,3.7857778,<b>Pathogenic</b>,V142A
+132,8.783187,2.5257015,<b>Pathogenic</b>,V142I
+133,9.489995,2.635592,<b>Benign</b>,K146R
+134,9.081366,2.946157,<b>Likely benign</b>,E147D
+135,9.008452,2.8847072,<b>Benign</b>,wt
