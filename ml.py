@@ -1,6 +1,4 @@
 import os
-import platform
-
 import pandas as pd
 import numpy as np
 
@@ -16,17 +14,14 @@ from sklearn.model_selection import cross_val_score, StratifiedKFold
 from sklearn.metrics import roc_curve, auc, f1_score, precision_score, recall_score, confusion_matrix, classification_report
 from sklearn.metrics import accuracy_score 
 from sklearn.ensemble import RandomForestClassifier
-
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.metrics import roc_curve, auc
 
 import shap     
 
-import plotly
 from plotly import graph_objects as go 
 import plotly.express as px
-
-
 
 from sklearn.model_selection import GridSearchCV
 
@@ -209,7 +204,7 @@ def train_test_split(data, dataset_path, test_size = 0.7, target_name = 'Target'
     return X_train, X_test, y_train, y_test
 
 
-def grid_search_model(model, X, y, name, scoring='roc_auc', cv=3):
+def grid_search_model(model, X, y, name, scoring='accuracy', cv=3):
     """
     Perform grid search for hyperparameter tuning of a given model.
 
@@ -237,7 +232,7 @@ def grid_search_model(model, X, y, name, scoring='roc_auc', cv=3):
             'C': [0.1, 1, 10]
         },
         'KNN': {
-            'n_neighbors': [2, 4, 7],
+            'n_neighbors': [2, 4],
             'metric': ['euclidean', 'manhattan']
         },
         'DT': {
@@ -265,11 +260,11 @@ def grid_search_model(model, X, y, name, scoring='roc_auc', cv=3):
 
 
 
-def baselineComparison(X, y, scoring='roc_auc', cv_split = 5, class_weight=True):
+def baselineComparison(X, y, scoring='accuracy', cv_split = 5, class_weight=True):
     '''Input:
     X: array-like (features)
     y: array-like (target values)
-    scoring: metric for cross-validation (default: 'roc_auc')
+    scoring: metric for cross-validation (default: 'accuracy')
     cv_split: number of cross-validation splits (default: 5)
     class_weight: boolean, True for classification problems (default True)
     '''
@@ -294,7 +289,7 @@ def baselineComparison(X, y, scoring='roc_auc', cv_split = 5, class_weight=True)
     ]
     for name, model in models_grid:
         print(f"Grid search for {name}...")
-        best_model, _ = grid_search_model(model, X, y, name)
+        best_model, _ = grid_search_model(model, X, y, name, scoring=scoring, cv=cv_split)
         print(f"Best model for {name}: {best_model}")
         models.append((name, best_model))
    
@@ -386,7 +381,9 @@ def baselineComparison(X, y, scoring='roc_auc', cv_split = 5, class_weight=True)
         msg = f"{nameModel}: {np.mean(scores):.4f} ({np.std(scores):.4f})"
         print(msg)
 
-    best_model = (best_nameModel, best_model)
+    calibrated_model = CalibratedClassifierCV(best_model, cv='prefit')
+    calibrated_model.fit(X_train_res, y_train_res)
+    best_model = (best_nameModel, calibrated_model)
     return best_model
 
 

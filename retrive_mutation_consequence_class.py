@@ -16,7 +16,6 @@ def get_mutation_consequences(uniprot_id: str, fasta_sequence: str) -> pd.DataFr
 
     url = "https://www.ebi.ac.uk/proteins/api/variation?offset=0&size=100&location={}&accession={}"    
     mutation_consequences = {}
-    
     for i, wt in enumerate(fasta_sequence): 
         location = i + 1  # UniProt uses 1-based indexing
         location = str(location)
@@ -26,9 +25,13 @@ def get_mutation_consequences(uniprot_id: str, fasta_sequence: str) -> pd.DataFr
             return None
         data = response.json()[0]
         features = data.get("features")
+        #print(features)
         if not features:
             print(f"No mutations found for {uniprot_id} at position {i+1}.")
             continue
+        #else:
+        #    print(f"Mutations found for {uniprot_id} at position {i+1}.")
+
         for feature in features:
             # Extract "mutatedType""
             if "mutatedType" in feature:

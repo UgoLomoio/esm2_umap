@@ -1,0 +1,4 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+cadd,P35557,50.0,50.0,25.0,0.3333,,1.0
+cadd,P20823,58.75,54.49,50.45,0.3966,0.5045,0.5897
+cadd,P41235,,,,,,

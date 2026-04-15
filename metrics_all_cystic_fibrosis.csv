@@ -1,0 +1,8 @@
+,mean_accuracy,std_accuracy,mean_precision,std_precision,mean_recall,std_recall,mean_f1,std_f1,mean_roc_auc,std_roc_auc,mean_pr_auc,std_pr_auc
+esm2+umap+ml,96.5,,85.97,,66.4,,0.7217,,0.664,,0.9693,
+esm2+ml,95.5,,72.98,,55.29,,0.5793,,0.5529,,0.9596,
+esm2+umap,95.52,,97.75,,55.0,,0.5794,,0.55,,0.955,
+vesm,88.0,,47.83,,45.83,,0.4681,,0.4583,,0.9568,
+revel,94.44,,50.0,,47.22,,0.4857,,,,1.0,
+cadd,94.44,,50.0,,47.22,,0.4857,,,,1.0,
+alphamissense,94.44,,50.0,,47.22,,0.4857,,,,1.0,

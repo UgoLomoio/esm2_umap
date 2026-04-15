@@ -1,0 +1,2 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+vesm,P13569,88.0,47.83,45.83,0.4681,0.4583,0.9568

@@ -1,0 +1,4 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+revel,P35557,50.0,50.0,25.0,0.3333,,1.0
+revel,P20823,56.25,28.85,47.87,0.36,0.4787,0.5774
+revel,P41235,,,,,,

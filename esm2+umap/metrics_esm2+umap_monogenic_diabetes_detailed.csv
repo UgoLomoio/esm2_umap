@@ -1,0 +1,4 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+esm2+umap,P35557,97.5,98.74,62.5,0.6936,0.625,0.9748
+esm2+umap,P20823,74.7,87.2,52.27,0.4701,0.5227,0.7439
+esm2+umap,P41235,83.33,91.3,60.0,0.619,0.6,0.8261

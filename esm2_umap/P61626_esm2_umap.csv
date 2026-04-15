@@ -1,17 +1,17 @@
-,<b>UMAP-1</b>,<b>UMAP-2</b>,Consequence,Variant
-0,5.1167703,3.6110916,<b>Benign</b>,L4F
-1,5.1338058,3.5755577,<b>Benign</b>,L4V
-2,6.0890956,4.7199864,<b>Likely benign</b>,W52C
-3,5.7707014,4.7307897,<b>Pathogenic</b>,D67H
-4,5.312486,3.4005296,<b>Pathogenic</b>,D67N
-5,5.979977,4.5932574,<b>Pathogenic</b>,I74T
-6,5.0477376,3.559576,<b>Pathogenic</b>,F75I
-7,5.924272,4.7870326,<b>Pathogenic</b>,W82R
-8,5.269478,3.2455525,<b>Pathogenic</b>,D85H
-9,5.2951527,3.3945873,<b>Benign</b>,T88I
-10,5.4093776,3.362696,<b>Benign</b>,T88N
-11,5.221028,3.3973215,<b>Likely benign</b>,A91G
-12,5.98089,4.516177,<b>Benign</b>,V139I
-13,5.8240504,4.585046,<b>Benign</b>,V139L
-14,5.255313,3.521474,<b>Likely benign</b>,G145D
-15,5.885208,4.644657,<b>Benign</b>,wt
+,<b>UMAP-1</b>,<b>UMAP-2</b>,Split,Variant,Consequence
+0,1.3914828,2.0463076,train,L4F,Benign
+1,1.9361135,2.6178308,train,F75I,Benign
+2,4.6620517,4.7240553,train,D85H,Pathogenic
+3,2.0722275,1.9109932,train,L4V,Pathogenic
+4,5.6482286,5.560282,train,I74T,Pathogenic
+5,1.1049771,2.6323962,train,V139L,Pathogenic
+6,1.7616626,3.7373302,train,T88I,Pathogenic
+7,1.6170552,3.2891378,train,V139I,Benign
+8,6.135162,5.315777,train,D67N,Benign
+9,6.0968723,5.972625,train,D67H,Benign
+10,5.4483004,4.879879,train,WT,Benign
+11,6.213612,4.165735,test,T88N,Pathogenic
+12,0.21190491,2.5863924,test,W82R,Benign
+13,6.2912884,4.0524206,other,W52C,Likely benign
+14,0.27709386,2.1813881,other,A91G,Likely benign
+15,3.1965399,2.9754846,other,G145D,Likely benign

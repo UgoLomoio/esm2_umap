@@ -1,0 +1,4 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+esm1b,P35557,,,,,,
+esm1b,P20823,,,,,,
+esm1b,P41235,,,,,,

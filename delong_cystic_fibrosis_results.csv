@@ -1,0 +1,22 @@
+method_a,method_b,n_proteins,n_samples,auc_a,auc_b,z_score,p_value,significant (α=0.05)
+esm2+umap,esm2+ml,1,200,0.6027,0.4863,0.711,0.477103,False
+esm2+umap,esm2+umap+ml,1,200,0.6027,0.3243,1.7374,0.082322,False
+esm2+umap,revel,1,5,,,,,False
+esm2+umap,cadd,1,5,,,,,False
+esm2+umap,alphamissense,1,5,,,,,False
+esm2+umap,vesm,1,9,0.75,1.0,,,False
+esm2+ml,esm2+umap+ml,1,200,0.4863,0.3243,1.1354,0.256223,False
+esm2+ml,revel,1,5,,,,,False
+esm2+ml,cadd,1,5,,,,,False
+esm2+ml,alphamissense,1,5,,,,,False
+esm2+ml,vesm,1,9,0.125,1.0,,,False
+esm2+umap+ml,revel,1,5,,,,,False
+esm2+umap+ml,cadd,1,5,,,,,False
+esm2+umap+ml,alphamissense,1,5,,,,,False
+esm2+umap+ml,vesm,1,9,,,,,False
+revel,cadd,1,18,,,,,False
+revel,alphamissense,1,18,,,,,False
+revel,vesm,1,18,,,,,False
+cadd,alphamissense,1,18,,,,,False
+cadd,vesm,1,18,,,,,False
+alphamissense,vesm,1,18,,,,,False

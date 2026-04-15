@@ -1,0 +1,5 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+alphamissense,P02768,81.08,90.28,56.25,0.5573,0.5625,0.3142
+alphamissense,P02766,81.25,41.94,48.15,0.4483,0.4815,0.8389
+alphamissense,P02671,45.45,47.01,47.01,0.4545,0.4701,0.3955
+alphamissense,P02647,70.97,37.93,45.83,0.4151,0.4583,0.7599

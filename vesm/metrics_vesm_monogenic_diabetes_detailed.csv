@@ -1,0 +1,4 @@
+method,protein,accuracy,precision,recall,f1,roc_auc,pr_auc
+vesm,P35557,81.82,50.0,40.91,0.45,,1.0
+vesm,P20823,63.41,35.37,42.98,0.3881,0.4298,0.7117
+vesm,P41235,50.0,50.0,25.0,0.3333,,1.0

@@ -1,0 +1,953 @@
+	Clinical Significance
+>1I	Variant of uncertain significance
+>1L	Likely benign
+p3Y	Unknown
+|4G	Unknown
+|4N	Likely benign
+P5G	Unknown
+P5K	Unknown
+36T	Variant of uncertain significance
+36V	Unknown
+57G	Unknown
+57K	Unknown
+59*	Pathogenic
+59K	Unknown
+59Q	Pathogenic
+710T	Variant of uncertain significance
+710V	Unknown
+|11G	Unknown
+|11P	Benign
+|11T	Benign
+|11V	Unknown
+H12R	Variant of uncertain significance
+X13N	Unknown
+X13Q	Unknown
+K14D	Unknown
+K14K	Unknown
+K14Q	Unknown
+K14V	Unknown
+415R	Variant of uncertain significance
+_16E	Pathogenic
+_16G	Unknown
+H17A	Unknown
+H17G	Unknown
+H17Q	Variant of uncertain significance
+U18*	Likely pathogenic
+U18H	Variant of uncertain significance
+U18K	Likely pathogenic
+U18R	Variant of uncertain significance
+M19M	Likely pathogenic
+M19N	Pathogenic
+A20P	Pathogenic
+N21V	Unknown
+ 22G	Unknown
+ 22Q	Unknown
+e24*	Pathogenic
+e24H	Unknown
+x25Q	Likely pathogenic
+x25R	Likely pathogenic
+o26*	Pathogenic
+o26R	Unknown
+k27K	Unknown
+k27Q	Unknown
+i28K	Variant of uncertain significance
+i28V	Unknown
+n29E	Unknown
+n29G	Unknown
+n29Y	Variant of uncertain significance
+a30M	Unknown
+a30P	Likely pathogenic
+s31N	Unknown
+s31R	Unknown
+-33A	Likely pathogenic
+-33E	Likely pathogenic
+-33G	Likely pathogenic
+434I	Likely pathogenic
+ 35*	Likely pathogenic
+ 35K	Unknown
+O36P	Likely pathogenic
+O36Q	Likely pathogenic
+O36W	Pathogenic
+S37K	Variant of uncertain significance
+S37R	Pathogenic
+S37T	Likely pathogenic
+S37V	Likely pathogenic
+=38*	Pathogenic
+=38L	Likely pathogenic
+=38P	Pathogenic
+H39E	Unknown
+o40*	Pathogenic
+o40K	Pathogenic
+m41R	Likely pathogenic
+m41T	Likely pathogenic
+m41V	Variant of uncertain significance
+o42A	Unknown
+o42G	Unknown
+o42H	Variant of uncertain significance
+ 43C	Pathogenic
+ 43H	Pathogenic
+ 43P	Pathogenic
+ 43S	Pathogenic
+s44C	Likely pathogenic
+s44D	Likely pathogenic
+s44S	Pathogenic
+a45P	Variant of uncertain significance
+a45Q	Unknown
+p46G	Unknown
+p46K	Pathogenic
+p46M	Pathogenic
+e48K	Likely benign
+n49I	Likely pathogenic
+n49N	Likely pathogenic
+n49S	Variant of uncertain significance
+s50D	Pathogenic
+s50L	Variant of uncertain significance
+s50Y	Pathogenic
+ 51*	Likely pathogenic
+ 51G	Unknown
+ 51K	Unknown
+ 51Q	Unknown
+O52K	Unknown
+X53S	Pathogenic
+X53V	Pathogenic
+=54N	Unknown
+=54R	Likely pathogenic
+656R	Unknown
+656T	Likely pathogenic
+057I	Pathogenic
+057K	Likely pathogenic
+ 59A	Pathogenic
+ 59S	Pathogenic
+G60I	Pathogenic
+G60P	Unknown
+N61*	Pathogenic
+N61N	Variant of uncertain significance
+N61S	Pathogenic
+=62A	Pathogenic
+=62M	Pathogenic
+G63C	Variant of uncertain significance
+G63H	Variant of uncertain significance
+G63L	Variant of uncertain significance
+C64F	Unknown
+K65I	Pathogenic
+ 66S	Unknown
+P67G	Unknown
+E68D	Benign
+E68S	Unknown
+170K	Pathogenic
+170Q	Likely pathogenic
+S72E	Variant of uncertain significance
+S72R	Pathogenic
+V73E	Variant of uncertain significance
+=74I	Unknown
+175F	Unknown
+M76A	Unknown
+M76Y	Variant of uncertain significance
+L77P	Pathogenic
+D78E	Pathogenic
+D78Y	Pathogenic
+D79M	Unknown
+R80A	Pathogenic
+R80D	Pathogenic
+R80S	Pathogenic
+R80V	Unknown
+A81D	Likely pathogenic
+R82I	Pathogenic
+M83D	Unknown
+E84S	Variant of uncertain significance
+E84V	Unknown
+A85S	Variant of uncertain significance
+A85W	Likely pathogenic
+K90N	Unknown
+K90T	Likely pathogenic
+V91L	Pathogenic
+E92E	Unknown
+E92V	Unknown
+Q93A	Variant of uncertain significance
+L95G	Unknown
+A96*	Pathogenic
+A96K	Unknown
+E97E	Unknown
+E97R	Unknown
+F98*	Pathogenic
+F98H	Unknown
+Q99*	Pathogenic
+Q99C	Pathogenic
+Q99R	Pathogenic
+L100G	Unknown
+L100R	Unknown
+Q101A	Unknown
+Q101L	Variant of uncertain significance
+Q101M	Variant of uncertain significance
+E102*	Pathogenic
+E102T	Unknown
+E103N	Unknown
+E103S	Pathogenic
+D104E	Unknown
+L105N	Unknown
+L105Q	Variant of uncertain significance
+L105R	Variant of uncertain significance
+K106*	Pathogenic
+K106H	Variant of uncertain significance
+K106P	Likely pathogenic
+K106R	Likely pathogenic
+K107T	Unknown
+V108*	Pathogenic
+V108C	Variant of uncertain significance
+V108D	Pathogenic
+V108F	Variant of uncertain significance
+V108H	Pathogenic
+R110M	Variant of uncertain significance
+R110S	Variant of uncertain significance
+R110T	Pathogenic
+R111L	Variant of uncertain significance
+M112K	Variant of uncertain significance
+Q113N	Unknown
+K114T	Unknown
+E115K	Unknown
+E115T	Unknown
+E115V	Variant of uncertain significance
+M116P	Pathogenic
+D117C	Likely pathogenic
+D117D	Unknown
+D117R	Likely pathogenic
+D117S	Likely pathogenic
+D117V	Likely pathogenic
+R118A	Variant of uncertain significance
+R118S	Variant of uncertain significance
+G119D	Pathogenic
+G119G	Variant of uncertain significance
+G119T	Variant of uncertain significance
+L120D	Variant of uncertain significance
+L120K	Unknown
+R121I	Unknown
+R121K	Unknown
+R121V	Unknown
+L122I	Likely pathogenic
+L122P	Likely pathogenic
+L122V	Likely pathogenic
+E123L	Variant of uncertain significance
+E123S	Variant of uncertain significance
+T124H	Pathogenic
+T124N	Pathogenic
+T124V	Likely pathogenic
+T124Y	Unknown
+H125C	Variant of uncertain significance
+H125N	Variant of uncertain significance
+E126T	Variant of uncertain significance
+E127A	Variant of uncertain significance
+E127F	Unknown
+E127T	Unknown
+A128D	Variant of uncertain significance
+S129*	Pathogenic
+S129F	Variant of uncertain significance
+S129R	Unknown
+S129Y	Pathogenic
+V130F	Variant of uncertain significance
+V130N	Likely pathogenic
+V130T	Likely pathogenic
+K131P	Pathogenic
+M132N	Variant of uncertain significance
+L133I	Likely pathogenic
+L133L	Likely pathogenic
+L133V	Variant of uncertain significance
+T135N	Unknown
+Y136E	Unknown
+Y136R	Unknown
+V137R	Pathogenic
+R138H	Unknown
+S139L	Variant of uncertain significance
+P141P	Variant of uncertain significance
+P141Q	Variant of uncertain significance
+P141R	Unknown
+G143L	Variant of uncertain significance
+G143N	Variant of uncertain significance
+S144P	Variant of uncertain significance
+S144V	Variant of uncertain significance
+E145L	Variant of uncertain significance
+E145S	Unknown
+V146M	Unknown
+V146P	Pathogenic
+V146R	Likely pathogenic
+G147C	Unknown
+G147D	Variant of uncertain significance
+D148I	Variant of uncertain significance
+D148S	Variant of uncertain significance
+F149I	Unknown
+L150L	Likely pathogenic
+L150S	Pathogenic
+L150V	Unknown
+L150Y	Pathogenic
+S151P	Likely pathogenic
+S151T	Pathogenic
+S151Y	Likely pathogenic
+L152I	Pathogenic
+L152L	Pathogenic
+L152S	Pathogenic
+D153H	Likely pathogenic
+D153S	Likely pathogenic
+L154A	Likely pathogenic
+L154G	Likely pathogenic
+L154L	Unknown
+G155G	Likely pathogenic
+G155S	Likely pathogenic
+G155T	Likely pathogenic
+G156D	Likely pathogenic
+G156Q	Unknown
+G156Y	Likely pathogenic
+T157*	Pathogenic
+T157K	Pathogenic
+N158E	Unknown
+F159M	Likely pathogenic
+F159N	Likely pathogenic
+F159T	Variant of uncertain significance
+F159V	Pathogenic
+R160H	Likely pathogenic
+R160N	Pathogenic
+V161*	Pathogenic
+V161R	Likely pathogenic
+M162D	Pathogenic
+M162S	Variant of uncertain significance
+V164F	Unknown
+V164P	Pathogenic
+V166I	Unknown
+G167*	Pathogenic
+G167C	Pathogenic
+G167G	Likely pathogenic
+G167R	Likely pathogenic
+E168A	Pathogenic
+E168I	Pathogenic
+E168N	Pathogenic
+E168P	Pathogenic
+E168S	Pathogenic
+G169N	Unknown
+G169R	Pathogenic
+E170S	Unknown
+E170V	Likely pathogenic
+E171L	Unknown
+E171V	Likely pathogenic
+Q173P	Variant of uncertain significance
+Q173V	Unknown
+W174L	Pathogenic
+S175A	Likely pathogenic
+S175E	Likely pathogenic
+S175R	Pathogenic
+S175V	Variant of uncertain significance
+V176E	Likely pathogenic
+V176G	Likely pathogenic
+V176T	Variant of uncertain significance
+K177D	Variant of uncertain significance
+K177L	Variant of uncertain significance
+T178E	Pathogenic
+T178R	Likely pathogenic
+K179D	Variant of uncertain significance
+H180K	Likely pathogenic
+H180S	Variant of uncertain significance
+Q181A	Likely pathogenic
+M182L	Pathogenic
+M182M	Pathogenic
+Y183W	Unknown
+S184P	Pathogenic
+I185P	Likely pathogenic
+I185R	Likely pathogenic
+P186*	Pathogenic
+P186Q	Variant of uncertain significance
+E187E	Benign
+E187H	Likely pathogenic
+E187N	Unknown
+E187V	Unknown
+E187Y	Pathogenic
+D188P	Likely pathogenic
+D188T	Pathogenic
+D188V	Pathogenic
+A189M	Likely pathogenic
+A189T	Pathogenic
+A189V	Variant of uncertain significance
+M190*	Pathogenic
+M190E	Variant of uncertain significance
+T191G	Pathogenic
+T191Q	Pathogenic
+T191W	Pathogenic
+G192K	Unknown
+G192S	Variant of uncertain significance
+T193R	Variant of uncertain significance
+A194G	Unknown
+A194N	Unknown
+M196*	Pathogenic
+M196D	Unknown
+M196G	Likely pathogenic
+L197T	Likely pathogenic
+F198A	Unknown
+F198N	Unknown
+D199A	Unknown
+D199M	Variant of uncertain significance
+Y200G	Unknown
+Y200L	Pathogenic
+I201S	Pathogenic
+I201V	Unknown
+S202R	Pathogenic
+S202T	Pathogenic
+S202V	Likely pathogenic
+E203*	Pathogenic
+E203A	Pathogenic
+E203L	Unknown
+C204*	Pathogenic
+C204D	Variant of uncertain significance
+C204K	Likely pathogenic
+I205E	Pathogenic
+I205G	Likely pathogenic
+I205H	Pathogenic
+I205N	Unknown
+I205V	Likely pathogenic
+I205Y	Likely pathogenic
+S206M	Pathogenic
+S206P	Pathogenic
+F208P	Likely pathogenic
+F208T	Pathogenic
+F208V	Pathogenic
+L209M	Pathogenic
+D210I	Pathogenic
+D210K	Pathogenic
+D210M	Likely pathogenic
+D210T	Pathogenic
+D210V	Likely pathogenic
+K211M	Likely pathogenic
+K211N	Variant of uncertain significance
+K211T	Pathogenic
+K211V	Unknown
+H212F	Unknown
+Q213R	Pathogenic
+Q213Y	Variant of uncertain significance
+M214*	Pathogenic
+M214C	Pathogenic
+K215*	Pathogenic
+K215F	Unknown
+K215N	Unknown
+H216K	Variant of uncertain significance
+K217N	Benign
+L219*	Unknown
+P220*	Pathogenic
+P220F	Variant of uncertain significance
+P220R	Likely pathogenic
+P220Y	Likely pathogenic
+L221K	Pathogenic
+G222A	Unknown
+G222I	Unknown
+F223R	Pathogenic
+F223S	Pathogenic
+F223V	Variant of uncertain significance
+T224I	Unknown
+T224R	Pathogenic
+T224T	Pathogenic
+F225M	Pathogenic
+F225T	Variant of uncertain significance
+F225V	Unknown
+S226A	Likely pathogenic
+S226G	Likely pathogenic
+S226L	Pathogenic
+S226M	Pathogenic
+F227C	Pathogenic
+F227D	Likely pathogenic
+F227R	Pathogenic
+F227S	Pathogenic
+P228A	Pathogenic
+P228K	Pathogenic
+P228M	Pathogenic
+P228R	Pathogenic
+V229D	Unknown
+V229S	Variant of uncertain significance
+R230R	Likely pathogenic
+R230Y	Pathogenic
+H231D	Variant of uncertain significance
+H231H	Variant of uncertain significance
+H231I	Variant of uncertain significance
+E232D	Pathogenic
+E232T	Likely pathogenic
+D233R	Pathogenic
+I234C	Likely pathogenic
+I234H	Unknown
+D235T	Pathogenic
+D235V	Pathogenic
+K236K	Pathogenic
+K236V	Variant of uncertain significance
+G237K	Variant of uncertain significance
+G237Q	Variant of uncertain significance
+G237V	Variant of uncertain significance
+L239*	Pathogenic
+L239H	Variant of uncertain significance
+L239K	Unknown
+L239R	Variant of uncertain significance
+L240D	Likely pathogenic
+L240K	Unknown
+L240T	Variant of uncertain significance
+T243P	Pathogenic
+K244E	Likely pathogenic
+K244G	Likely pathogenic
+K244L	Variant of uncertain significance
+K244M	Variant of uncertain significance
+G245*	Unknown
+G245G	Variant of uncertain significance
+G245K	Unknown
+F246A	Likely pathogenic
+F246E	Likely pathogenic
+F246R	Pathogenic
+K247E	Variant of uncertain significance
+K247G	Unknown
+A248*	Unknown
+A248K	Pathogenic
+A248Q	Unknown
+S249R	Unknown
+S249S	Unknown
+G250C	Pathogenic
+G250H	Likely pathogenic
+G250P	Variant of uncertain significance
+A251I	Likely pathogenic
+A251L	Unknown
+A251T	Likely pathogenic
+A251V	Pathogenic
+E252F	Variant of uncertain significance
+E252G	Pathogenic
+E252W	Variant of uncertain significance
+G253A	Likely pathogenic
+G253F	Likely pathogenic
+G253G	Likely pathogenic
+G253I	Likely pathogenic
+N254H	Pathogenic
+N254K	Pathogenic
+N255A	Pathogenic
+V256*	Pathogenic
+V256D	Likely pathogenic
+V256K	Pathogenic
+V256Q	Pathogenic
+V257*	Pathogenic
+V257L	Unknown
+V257R	Pathogenic
+V257S	Pathogenic
+G258C	Pathogenic
+G258D	Variant of uncertain significance
+G258S	Pathogenic
+L259D	Pathogenic
+L259S	Likely pathogenic
+L259T	Pathogenic
+L259V	Pathogenic
+L260L	Unknown
+L260S	Likely pathogenic
+R261E	Pathogenic
+R261R	Pathogenic
+D262N	Variant of uncertain significance
+D262Y	Variant of uncertain significance
+A263F	Unknown
+A263P	Pathogenic
+I264S	Pathogenic
+K265*	Pathogenic
+K265K	Pathogenic
+R266P	Variant of uncertain significance
+R266Q	Variant of uncertain significance
+R267E	Unknown
+R267H	Variant of uncertain significance
+R267N	Unknown
+G268D	Unknown
+G268K	Pathogenic
+F270P	Variant of uncertain significance
+F270Q	Variant of uncertain significance
+E271M	Unknown
+E271P	Likely pathogenic
+M272*	Pathogenic
+M272A	Unknown
+M272K	Unknown
+D273*	Pathogenic
+D273C	Variant of uncertain significance
+D273F	Variant of uncertain significance
+V274E	Likely pathogenic
+V274H	Variant of uncertain significance
+V275C	Pathogenic
+V275G	Pathogenic
+V275H	Likely pathogenic
+V275L	Likely pathogenic
+V275P	Likely pathogenic
+A276V	Unknown
+M277E	Variant of uncertain significance
+M277G	Variant of uncertain significance
+M277M	Unknown
+V278E	Pathogenic
+V278V	Likely pathogenic
+V278Y	Unknown
+N279*	Pathogenic
+N279G	Variant of uncertain significance
+N279K	Pathogenic
+N279Q	Pathogenic
+V282V	Unknown
+A283T	Unknown
+T284L	Variant of uncertain significance
+M285C	Variant of uncertain significance
+M285R	Variant of uncertain significance
+M285S	Variant of uncertain significance
+M285V	Variant of uncertain significance
+I286*	Pathogenic
+S287E	Variant of uncertain significance
+S287H	Unknown
+S287L	Unknown
+C288R	Unknown
+Y289*	Pathogenic
+Y289C	Pathogenic
+Y289H	Unknown
+Y290K	Likely pathogenic
+E291*	Pathogenic
+E291E	Pathogenic
+E291Q	Variant of uncertain significance
+H293R	Pathogenic
+H293T	Variant of uncertain significance
+Q294C	Variant of uncertain significance
+Q294D	Variant of uncertain significance
+Q294R	Variant of uncertain significance
+Q294V	Likely pathogenic
+C295D	Likely pathogenic
+C295R	Variant of uncertain significance
+C295S	Pathogenic
+C295V	Likely pathogenic
+E296Q	Unknown
+G298K	Pathogenic
+G298L	Unknown
+G298V	Unknown
+M299D	Pathogenic
+M299R	Pathogenic
+I300G	Likely pathogenic
+I300K	Pathogenic
+I300Q	Pathogenic
+G302L	Variant of uncertain significance
+T303L	Pathogenic
+T303Q	Pathogenic
+T303W	Likely pathogenic
+G304F	Unknown
+G304P	Pathogenic
+C305G	Likely pathogenic
+C305L	Unknown
+N306P	Likely pathogenic
+N306Q	Likely pathogenic
+N306R	Likely pathogenic
+A307F	Variant of uncertain significance
+A307P	Variant of uncertain significance
+C308W	Pathogenic
+Y309P	Pathogenic
+M310G	Unknown
+M310M	Unknown
+E311E	Unknown
+E311N	Unknown
+E312K	Unknown
+E312Q	Unknown
+M313T	Unknown
+Q314P	Pathogenic
+Q314R	Pathogenic
+N315F	Variant of uncertain significance
+N315H	Pathogenic
+V316L	Variant of uncertain significance
+V316V	Likely pathogenic
+V316Y	Likely pathogenic
+E317P	Variant of uncertain significance
+E317Q	Pathogenic
+L318R	Pathogenic
+L318W	Pathogenic
+V319K	Unknown
+G321C	Unknown
+D322*	Likely pathogenic
+D322K	Unknown
+E323R	Unknown
+G324P	Pathogenic
+G324R	Pathogenic
+R325C	Unknown
+R325H	Unknown
+R325S	Unknown
+M326P	Pathogenic
+C327C	Unknown
+C327H	Unknown
+V328*	Pathogenic
+V328E	Unknown
+V328R	Unknown
+T330L	Variant of uncertain significance
+T330S	Likely pathogenic
+T330V	Variant of uncertain significance
+T330Y	Unknown
+W332A	Unknown
+W332M	Likely pathogenic
+W332R	Likely pathogenic
+G333C	Unknown
+G333H	Unknown
+A334L	Unknown
+F335E	Variant of uncertain significance
+F335L	Unknown
+G336*	Pathogenic
+G336L	Pathogenic
+G336W	Unknown
+D337H	Unknown
+S338G	Variant of uncertain significance
+S338L	Unknown
+S338M	Variant of uncertain significance
+G339D	Likely pathogenic
+G339G	Pathogenic
+G339K	Pathogenic
+E340G	Likely pathogenic
+E340I	Likely pathogenic
+E340N	Pathogenic
+E340T	Pathogenic
+L341N	Unknown
+D342P	Benign
+D342R	Unknown
+D342S	Benign
+E343C	Unknown
+F344Y	Likely pathogenic
+L345G	Variant of uncertain significance
+L345H	Unknown
+L345L	Unknown
+L346R	Unknown
+E347*	Unknown
+E347E	Unknown
+E347H	Unknown
+Y348F	Likely pathogenic
+R350T	Unknown
+L351*	Pathogenic
+V352*	Pathogenic
+E354M	Unknown
+S355P	Likely pathogenic
+N358*	Pathogenic
+N358P	Unknown
+N358Q	Unknown
+P359S	Unknown
+G360*	Likely pathogenic
+G360L	Variant of uncertain significance
+G360W	Variant of uncertain significance
+Q361S	Unknown
+Q362I	Variant of uncertain significance
+L363N	Likely pathogenic
+E365N	Variant of uncertain significance
+L367L	Variant of uncertain significance
+L367M	Pathogenic
+I368C	Unknown
+I368G	Variant of uncertain significance
+I368L	Unknown
+I368S	Variant of uncertain significance
+G369C	Unknown
+G369G	Unknown
+G369H	Unknown
+G369P	Pathogenic
+G369S	Unknown
+G370P	Variant of uncertain significance
+G370S	Unknown
+G370T	Unknown
+K371*	Pathogenic
+K371F	Pathogenic
+K371G	Variant of uncertain significance
+K371R	Likely pathogenic
+K371W	Pathogenic
+K371Y	Pathogenic
+Y372*	Likely pathogenic
+Y372Q	Likely pathogenic
+M373R	Unknown
+M373T	Unknown
+G374E	Likely pathogenic
+G374L	Likely pathogenic
+G374M	Likely pathogenic
+E375F	Likely pathogenic
+E375P	Variant of uncertain significance
+E375T	Variant of uncertain significance
+E375Y	Unknown
+V377C	Pathogenic
+V377H	Pathogenic
+V377L	Pathogenic
+V377S	Likely pathogenic
+R378C	Unknown
+R378D	Pathogenic
+R378G	Pathogenic
+R378P	Pathogenic
+R378T	Pathogenic
+R378V	Pathogenic
+L379E	Pathogenic
+L379G	Pathogenic
+L379V	Pathogenic
+V380P	Pathogenic
+V380Q	Unknown
+V380R	Pathogenic
+L381K	Likely pathogenic
+L381L	Unknown
+L381R	Likely pathogenic
+L381T	Pathogenic
+L382*	Pathogenic
+L382G	Likely pathogenic
+L382R	Pathogenic
+L382S	Pathogenic
+L382Y	Pathogenic
+R383*	Pathogenic
+R383A	Likely pathogenic
+R383L	Pathogenic
+R383P	Likely pathogenic
+R383T	Likely pathogenic
+R383W	Likely pathogenic
+L384E	Pathogenic
+L384P	Variant of uncertain significance
+L384T	Pathogenic
+L384V	Likely pathogenic
+V385E	Likely pathogenic
+V385R	Likely pathogenic
+V385V	Pathogenic
+D386P	Pathogenic
+D386R	Likely pathogenic
+D386V	Pathogenic
+E387E	Pathogenic
+E387T	Pathogenic
+E387V	Pathogenic
+N388D	Pathogenic
+L389A	Variant of uncertain significance
+L389D	Likely pathogenic
+L389I	Pathogenic
+L389L	Pathogenic
+L390N	Likely pathogenic
+L390T	Likely pathogenic
+L390V	Unknown
+F391K	Likely pathogenic
+H392C	Pathogenic
+H392G	Pathogenic
+H392H	Unknown
+H392L	Pathogenic
+H392P	Likely pathogenic
+H392S	Likely pathogenic
+G393T	Pathogenic
+E394C	Variant of uncertain significance
+E394H	Variant of uncertain significance
+E394L	Likely pathogenic
+E394P	Likely pathogenic
+E394S	Unknown
+A395*	Pathogenic
+A395D	Unknown
+A395G	Variant of uncertain significance
+A395Q	Unknown
+S396C	Unknown
+E397C	Pathogenic
+E397G	Likely pathogenic
+E397H	Pathogenic
+E397L	Pathogenic
+Q398N	Unknown
+L399*	Pathogenic
+L399K	Unknown
+R400E	Unknown
+R400G	Unknown
+R400N	Unknown
+R400V	Unknown
+T401I	Variant of uncertain significance
+T401L	Variant of uncertain significance
+G403C	Variant of uncertain significance
+G403G	Variant of uncertain significance
+G403H	Unknown
+G403L	Unknown
+G403S	Variant of uncertain significance
+F405A	Variant of uncertain significance
+E406A	Variant of uncertain significance
+E406M	Variant of uncertain significance
+T407D	Variant of uncertain significance
+T407R	Variant of uncertain significance
+T407S	Variant of uncertain significance
+R408M	Variant of uncertain significance
+V410C	Pathogenic
+V410D	Pathogenic
+V410R	Pathogenic
+V410S	Pathogenic
+V410V	Pathogenic
+S411F	Pathogenic
+S411P	Unknown
+Q412A	Pathogenic
+Q412E	Pathogenic
+Q412G	Pathogenic
+Q412L	Likely pathogenic
+Q412M	Pathogenic
+V413*	Pathogenic
+E414*	Pathogenic
+E414E	Pathogenic
+E414N	Variant of uncertain significance
+S415P	Unknown
+D416P	Pathogenic
+D416R	Pathogenic
+T417R	Unknown
+G418N	Unknown
+D419L	Likely pathogenic
+D419S	Likely pathogenic
+D419V	Variant of uncertain significance
+R420E	Pathogenic
+R420N	Likely pathogenic
+K421*	Pathogenic
+K421G	Variant of uncertain significance
+Q422G	Variant of uncertain significance
+Q422L	Likely pathogenic
+Q422P	Likely pathogenic
+Q422W	Likely pathogenic
+I423S	Pathogenic
+I423Y	Pathogenic
+Y424P	Variant of uncertain significance
+Y424Y	Likely pathogenic
+N425T	Unknown
+N425V	Unknown
+L427G	Variant of uncertain significance
+S428C	Unknown
+S428H	Unknown
+S428S	Unknown
+T429K	Unknown
+T429S	Unknown
+L430P	Likely pathogenic
+L430V	Variant of uncertain significance
+G431A	Unknown
+G431M	Unknown
+G431R	Unknown
+L432S	Unknown
+R433N	Unknown
+R433C	Unknown
+P434*	Pathogenic
+P434F	Variant of uncertain significance
+S435K	Unknown
+T436F	Likely pathogenic
+T436N	Pathogenic
+T436V	Unknown
+T437I	Likely pathogenic
+T437P	Variant of uncertain significance
+T437S	Likely pathogenic
+D438V	Likely pathogenic
+D438Y	Variant of uncertain significance
+D440*	Pathogenic
+D440G	Variant of uncertain significance
+D440K	Unknown
+I441*	Pathogenic
+I441L	Pathogenic
+I441W	Pathogenic
+V442*	Pathogenic
+V442K	Pathogenic
+R443*	Pathogenic
+R443D	Unknown
+R443K	Variant of uncertain significance
+R444A	Variant of uncertain significance
+R444D	Variant of uncertain significance
+R444S	Unknown
+A445N	Unknown
+A445R	Variant of uncertain significance
+E447G	Pathogenic
+E447P	Pathogenic
+E447Q	Pathogenic
+E447W	Unknown
+V449S	Likely pathogenic
+V449T	Pathogenic
+V449V	Unknown
+S450S	Pathogenic
+S450V	Variant of uncertain significance
+R452L	Likely pathogenic
+A453*	Likely pathogenic
+A453L	Pathogenic
+A453W	Pathogenic
+A454E	Likely pathogenic
+A454V	Likely pathogenic
+H455E	Pathogenic
+H455G	Pathogenic
+H455M	Pathogenic
+M456V	Pathogenic
+C457R	Unknown
+A459*	Unknown
+A462I	Likely benign
+A462V	Unknown
+V464D	Unknown
+N466C	Pathogenic
+N466R	Likely pathogenic
+N466W	Likely pathogenic
