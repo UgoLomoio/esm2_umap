@@ -63,12 +63,12 @@ proteins       = get_proteins_for_disease(target_disease)
 
 only_our       = True
 repeat         = False
-compare_dist   = True
+compare_dist   = False
 k              = 3  
 seeds          = [42, 2, 512, 32, 543, 54, 12, 64, 321, 847] if repeat else [42]
 do_all         = False
 use_likely     = False
-distance_metric = "manhattan"  # default distance metric for UMAP; can be overridden by compare_dist flag
+distance_metric = "correlation"  # default distance metric for UMAP; can be overridden by compare_dist flag
 
 if repeat:
     only_our   = True

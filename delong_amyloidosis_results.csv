@@ -1,2 +1,4 @@
 method_a,method_b,n_proteins,n_samples,auc_a,auc_b,z_score,p_value,significant (α=0.05)
-esm2+umap,esm2+umap+ml,4,127,0.5378,0.8629,-5.6277,0.0,True
+esm2+umap,esm2+ml,4,126,0.5122,0.88,-5.5419,0.0,True
+esm2+umap,esm2+umap+ml,4,126,0.5122,0.8253,-4.1467,3.4e-05,True
+esm2+ml,esm2+umap+ml,4,126,0.88,0.8253,1.705,0.088197,False

@@ -71,7 +71,7 @@ def getembfromnpz(npz_file, filename="embeddings.npy"):
 
 def get_embeddings(SEQ, protein, mutation):
     
-    key = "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" #None
+    key = None
     if key is None:
         raise Exception("Get your NVIDIA NIM API key and paste it here (line 51 of esm2_umap.py)") #os.getenv("NGC_API_KEY") or input("Paste the Run Key: ")
 
